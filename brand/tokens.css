@@ -1,0 +1,81 @@
+/* ExelBud — tokeny marki
+   Wyekstrahowane z produkcyjnego CSS strony exelbud.pl (mirror 2026-08-13).
+   Każda wartość ma udokumentowane źródło w BRAND.md — nic tu nie jest zgadnięte.
+   To jest kanoniczne źródło prawdy dla marki. Divi CSS w wp-content/ NIE jest. */
+
+@import url("fonts/montserrat.css");
+
+:root {
+  /* --- KOLORY MARKI ------------------------------------------------------ */
+
+  /* Akcent podstawowy. Tło przycisku .cta, aktywna pozycja menu, ikony.
+     77 wystąpień w CSS — najczęstszy kolor niebędący bielą/czernią. */
+  --exelbud-accent:        #e02b20;
+
+  /* Tekst treści na jasnym tle. */
+  --exelbud-ink:           #474747;
+
+  /* Tła i powierzchnie. */
+  --exelbud-surface:       #ffffff;
+  --exelbud-surface-alt:   #f8f8f8;
+
+  /* Szarości pomocnicze: linie, obramowania, tekst drugorzędny. */
+  --exelbud-grey-100:      #ededed;
+  --exelbud-grey-200:      #d6d6d6;
+  --exelbud-grey-400:      #b2b2b2;
+  --exelbud-black:         #000000;
+
+  /* --- TYPOGRAFIA -------------------------------------------------------- */
+
+  --exelbud-font:          "Montserrat", Helvetica, Arial, sans-serif;
+
+  --exelbud-weight-body:   400;
+  --exelbud-weight-medium: 600;
+  --exelbud-weight-bold:   700;
+  --exelbud-weight-black:  800;
+
+  --exelbud-tracking-head: -0.02em;
+  --exelbud-leading-body:  1.6;
+
+  /* --- KSZTAŁT ----------------------------------------------------------- */
+
+  /* Zero zaokrągleń. Potwierdzone 10 wystąpieniami border-radius:0px
+     plus przyciskiem .cta. To celowa cecha marki, nie brak stylowania. */
+  --exelbud-radius:        0px;
+
+  --exelbud-space-unit:    8px;
+
+  /* Padding przycisku CTA — wartość produkcyjna z klasy .cta */
+  --exelbud-button-pad:    14px 15px;
+}
+
+/* --- KOMPONENT ODNIESIENIA -----------------------------------------------
+   Przycisk CTA odwzorowany 1:1 z produkcyjnej klasy .cta.
+   Oryginał: background:#e02b20; color:#fff; border:0; font-weight:bold;
+             padding:14px 15px; border-radius:0px                          */
+
+.exelbud-cta {
+  display: inline-block;
+  background: var(--exelbud-accent);
+  color: var(--exelbud-surface);
+  font-family: var(--exelbud-font);
+  font-weight: var(--exelbud-weight-bold);
+  padding: var(--exelbud-button-pad);
+  border: 0;
+  border-radius: var(--exelbud-radius);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+/* --- KOLORY, KTÓRYCH NIE UŻYWAĆ ------------------------------------------
+   Występują w repo, ale NIE są kolorami marki — to domyślne ustawienia
+   motywu Divi, odziedziczone przy budowie strony:
+
+     #e09900  globalny kolor linków Divi  ( a{color:#e09900} )
+     #ff741a  tło przycisku CTA w nawigacji — trzeci ciepły ton
+     #ffbc7e  border-color przycisków, niewidoczny (border:0)
+
+   Na żywej stronie współistnieją trzy ciepłe akcenty naraz. To realna
+   niespójność wdrożenia, nie błąd tego mirrora. Kanoniczny jest #e02b20:
+   siedzi na głównym CTA i na aktywnej pozycji menu.                        */

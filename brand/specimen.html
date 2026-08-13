@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ExelBud — specyfikacja marki</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  body {
+    font-family: var(--exelbud-font);
+    color: var(--exelbud-ink);
+    background: var(--exelbud-surface);
+    line-height: var(--exelbud-leading-body);
+    margin: 0;
+    padding: 48px 32px 80px;
+    max-width: 960px;
+  }
+  h1, h2, h3 { letter-spacing: var(--exelbud-tracking-head); margin: 0 0 8px; }
+  h1 { font-weight: 800; font-size: 44px; text-transform: uppercase; }
+  h2 {
+    font-weight: 700; font-size: 13px; text-transform: uppercase;
+    letter-spacing: 0.12em; color: var(--exelbud-grey-400);
+    margin: 56px 0 20px; padding-bottom: 8px;
+    border-bottom: 1px solid var(--exelbud-grey-100);
+  }
+  .lead { max-width: 62ch; margin: 0 0 8px; }
+  .note { font-size: 14px; color: var(--exelbud-grey-400); max-width: 68ch; }
+
+  .swatches { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 20px; }
+  .swatch { width: 150px; }
+  .chip {
+    height: 88px; border: 1px solid var(--exelbud-grey-100);
+    border-radius: var(--exelbud-radius);
+  }
+  .swatch code { font-size: 13px; font-weight: 700; display: block; margin-top: 8px; }
+  .swatch span { font-size: 12px; color: var(--exelbud-grey-400); display: block; }
+
+  .rejected .chip { opacity: .45; }
+  .rejected code { text-decoration: line-through; }
+
+  .scale div { margin-bottom: 4px; letter-spacing: var(--exelbud-tracking-head); }
+  .s48 { font-size: 48px; font-weight: 800; text-transform: uppercase; }
+  .s32 { font-size: 32px; font-weight: 700; }
+  .s24 { font-size: 24px; font-weight: 600; }
+  .s16 { font-size: 16px; font-weight: 400; }
+
+  table { border-collapse: collapse; width: 100%; font-size: 14px; margin-top: 16px; }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--exelbud-grey-100); }
+  th { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--exelbud-grey-400); }
+  td code { font-size: 13px; }
+  .logo-box { padding: 28px; background: var(--exelbud-surface-alt); display: inline-block; }
+  .logo-box img { display: block; max-width: 260px; height: auto; }
+</style>
+</head>
+<body>
+
+<h1>ExelBud</h1>
+<p class="lead">Specyfikacja marki wyekstrahowana z produkcyjnego CSS strony
+exelbud.pl. Każda wartość pochodzi z kodu — żadna nie jest propozycją
+projektową.</p>
+<p class="note">Ten plik dokumentuje stan istniejący. Nie jest projektem
+graficznym ani sugestią, jak marka powinna wyglądać.</p>
+
+<h2>Logo</h2>
+<div class="logo-box">
+  <img src="logo/exelbud-logo.png" alt="ExelBud">
+</div>
+<p class="note" style="margin-top:14px">Znak używany w nagłówku wszystkich
+sześciu podstron. Pozostałe logotypy w <code>wp-content/uploads/</code>
+(Orlex Invest, Tynki Fach-Bud) należą do partnerów i&nbsp;<strong>nie są
+marką ExelBud</strong>.</p>
+
+<h2>Kolory marki</h2>
+<div class="swatches">
+  <div class="swatch">
+    <div class="chip" style="background:#e02b20"></div>
+    <code>#e02b20</code><span>akcent — CTA, aktywne menu</span>
+  </div>
+  <div class="swatch">
+    <div class="chip" style="background:#474747"></div>
+    <code>#474747</code><span>tekst treści</span>
+  </div>
+  <div class="swatch">
+    <div class="chip" style="background:#ffffff"></div>
+    <code>#ffffff</code><span>tło podstawowe</span>
+  </div>
+  <div class="swatch">
+    <div class="chip" style="background:#f8f8f8"></div>
+    <code>#f8f8f8</code><span>tło alternatywne</span>
+  </div>
+  <div class="swatch">
+    <div class="chip" style="background:#ededed"></div>
+    <code>#ededed</code><span>linie, obramowania</span>
+  </div>
+  <div class="swatch">
+    <div class="chip" style="background:#b2b2b2"></div>
+    <code>#b2b2b2</code><span>tekst drugorzędny</span>
+  </div>
+</div>
+
+<h2>Kolory obecne w repo, które nie są marką</h2>
+<div class="swatches rejected">
+  <div class="swatch">
+    <div class="chip" style="background:#e09900"></div>
+    <code>#e09900</code><span>domyślny kolor linków Divi</span>
+  </div>
+  <div class="swatch">
+    <div class="chip" style="background:#ff741a"></div>
+    <code>#ff741a</code><span>przycisk CTA w nawigacji</span>
+  </div>
+  <div class="swatch">
+    <div class="chip" style="background:#ffbc7e"></div>
+    <code>#ffbc7e</code><span>border-color, niewidoczny</span>
+  </div>
+</div>
+<p class="note" style="margin-top:14px">Trzy ciepłe akcenty współistnieją na
+żywej stronie. To niespójność wdrożenia motywu, nie decyzja marki.
+Kanoniczny jest <code>#e02b20</code> — siedzi na głównym przycisku CTA
+i na aktywnej pozycji menu.</p>
+
+<h2>Typografia — Montserrat</h2>
+<div class="scale">
+  <div class="s48">Inwestycja w Rzeszowie</div>
+  <div class="s32">Mieszkania gotowe do odbioru</div>
+  <div class="s24">Otwarty rachunek powierniczy</div>
+  <div class="s16">Tekst treści. Montserrat 400, interlinia 1.6. Pełne polskie
+    znaki diakrytyczne: ą ć ę ł ń ó ś ź ż.</div>
+</div>
+
+<table>
+  <tr><th>Rola</th><th>Krój</th><th>Waga</th><th>Cechy</th></tr>
+  <tr><td>Nagłówki</td><td><code>Montserrat</code></td><td>700 / 800</td>
+      <td>wersaliki, tracking −0.02em</td></tr>
+  <tr><td>Nawigacja</td><td><code>Montserrat</code></td><td>700</td>
+      <td>wersaliki</td></tr>
+  <tr><td>Treść</td><td><code>Montserrat</code></td><td>400</td>
+      <td>interlinia 1.6</td></tr>
+</table>
+<p class="note" style="margin-top:14px">W repo występują też Poppins,
+Roboto&nbsp;Condensed, PT&nbsp;Sans i Open&nbsp;Sans — ładowane
+automatycznie przez motyw Divi. Nie należą do marki.</p>
+
+<h2>Kształt i komponent odniesienia</h2>
+<p><a class="exelbud-cta" href="#">Zapytaj o szczegóły</a></p>
+<table>
+  <tr><th>Właściwość</th><th>Wartość</th><th>Źródło w kodzie</th></tr>
+  <tr><td>Zaokrąglenie</td><td><code>0px</code></td>
+      <td>10 wystąpień <code>border-radius:0px</code></td></tr>
+  <tr><td>Tło przycisku</td><td><code>#e02b20</code></td>
+      <td>klasa <code>.cta</code></td></tr>
+  <tr><td>Padding</td><td><code>14px 15px</code></td>
+      <td>klasa <code>.cta</code></td></tr>
+  <tr><td>Obramowanie</td><td><code>0</code></td>
+      <td>klasa <code>.cta</code></td></tr>
+  <tr><td>Jednostka bazowa</td><td><code>8px</code></td>
+      <td>rytm odstępów sekcji</td></tr>
+</table>
+
+</body>
+</html>
